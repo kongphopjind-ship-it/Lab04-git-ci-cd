@@ -1,4 +1,6 @@
-# 🚀 Ekachai Kanya - Portfolio Website
+# 🚀 Kongphop Jindapronsuk - Portfolio Website
+# 🚀 1660702455
+# 🚀 05/02/2569
 
 ![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge&logo=statuspage)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
